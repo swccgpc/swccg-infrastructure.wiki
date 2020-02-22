@@ -2,3 +2,9 @@ This Wiki is for the **SWCCG Infrastructure**. For [information about the StarWa
 
 ## Change Management
 * [Infrastructure Changes](Infrastructure-Changes)
+
+
+## Terraform
+* [Workstation Setup for working with Terraform](Workstation-Setup-for-working-with-Terraform)
+
+
