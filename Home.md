@@ -1,4 +1,4 @@
 This Wiki is for the **SWCCG Infrastructure**. For [information about the StarWars Customizable Card Game, please go to the starwarsccg.org website](https://www.starwarsccg.org/)
 
 ## Change Management
-* [Infrastructure Changes]
+* [Infrastructure Changes](Infrastructure-Changes)
