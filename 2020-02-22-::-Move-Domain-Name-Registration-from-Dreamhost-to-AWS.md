@@ -8,6 +8,9 @@
 > Why are we doing this?
 
 * As we work to migrate off of Dreamhost, the domain registration needs to be somewhere that is _not_ Dreamhost.
+* AWS domain registration fees are less than Dreamhost:
+  * Dreamhost domain registration costs $15.99 per year.
+  * AWS domain registration costs $12 per year.
 
 ## Risks and Concerns
 
