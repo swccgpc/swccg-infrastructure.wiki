@@ -68,7 +68,7 @@ gzip -9 store-20200303-1900.sql
 #### Copy from the Dreamhost VPS to the AWS EC2 Instance
 
 ```bash
-rsync -avz dreamhost:starwarsccg.org/wpstore.1/ store.starwarsccg.org/
+rsync -avz dreamhost:starwarsccg.org/wpstore.disabled/ store.starwarsccg.org/
 ```
 
 #### Load the DB
@@ -94,6 +94,34 @@ UPDATE wp_posts
 UPDATE wp_postmeta
    SET meta_value = replace(meta_value,'https://www.starwarsccg.org/wpstore/',
                                        'https://store.starwarsccg.org/');
+
+--
+-- This trick works because the two urls are the same length.
+-- the wp_postmeta table uses serialized data:
+-- s:65:"http://71c.83c.myftpupload.com/wp-content/uploads/2019/04/003.png"
+--
+SELECT meta_value FROM wp_wgjx5g0dhb_postmeta LIMIT 1;
+UPDATE wp_postmeta
+   SET meta_value = replace(meta_value,'http://71c.83c.myftpupload.com',
+                                       'https://res.starwarsccg.org/wp');
+
+UPDATE wp_posts
+   SET guid = replace(guid, 'http://www.starwarsccg.org', 'https://res.starwarsccg.org')
+ WHERE guid LIKE '%.jpg'
+    OR guid LIKE '%.pdf'
+    OR guid LIKE '%.png';
+
+UPDATE wp_posts
+   SET guid = replace(guid, 'https://www.starwarsccg.org', 'https://res.starwarsccg.org')
+ WHERE guid LIKE '%.jpg'
+    OR guid LIKE '%.pdf'
+    OR guid LIKE '%.png';
+
+UPDATE wp_posts
+   SET guid = replace(guid, 'http://71c.83c.myftpupload.com', 'https://res.starwarsccg.org')
+ WHERE guid LIKE '%.jpg'
+    OR guid LIKE '%.pdf'
+    OR guid LIKE '%.png';
 
 
 ```
