@@ -133,7 +133,7 @@ EOF
 | Stage | Date |
 | ----- | ---- |
 | Planned release date into Staging?    | 2020-02-22 |
-| Planned release date into Production? | 2020-03-02 |
+| Planned release date into Production? | 2020-03-03 |
 
 ## Approval Sign-off
 
@@ -141,7 +141,7 @@ EOF
 
 | Name         | Approved | Date       | Description  | Notes |
 | ------------ | -------- | ---------- | ------------ | ----- |
-| Devon Hubner | Approved | 2020-03-02 | Website Team |       |
+| Devon Hubner | Approved | 2020-03-03 | Website Team |       |
 
 ## Release Results
 
@@ -150,6 +150,6 @@ EOF
 | Env            | Date       | Time        | Status |
 | -------------- | ---------- | ----------- | ------ |
 | **Staging**    | 2020-02-22 | 12:00 EST   |        |
-| **Production** | 2020-03-02 | 19:00 EST   |        |
+| **Production** | 2020-03-03 | 19:00 EST   |        |
 
 
