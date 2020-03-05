@@ -127,7 +127,7 @@ UPDATE wp_posts
 ```
 
 #### Install SMTP plugin and configure to use Amazon SES
-
+* `email-smtp.us-east-1.amazonaws.com:587`
 
 #### Update eMail Template
 
