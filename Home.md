@@ -9,7 +9,8 @@
 
 
 ## [Forum](Forum)
-
+* [Forum Signature Badges](Forum-Signature-Badges)
+* [Dealing with Bounced eMail Addresses by banning the domain](Dealing-with-Bounced-eMail-Addresses-by-banning-the-domain)
 
 ## EC2
 * [Gaining SSH Access to EC2 Instances](Gaining-SSH-Access-to-EC2-Instances)
