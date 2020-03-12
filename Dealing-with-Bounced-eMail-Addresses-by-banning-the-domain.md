@@ -57,3 +57,12 @@ cassettebk.com.		21599	IN	NS	jule.ns.cloudflare.com.
 cassettebk.com.		21599	IN	NS	sri.ns.cloudflare.com.
 
 ```
+  3. We can safely conclude that this domain exists for spamming alone and needs to be banned.
+
+## Ban the domain on our Forums
+
+* Go to ACP
+* Users and groups
+* Ban e-mails
+* Fill in the following in order to ban a specific domain name: `*@cassettebk.com`
+
