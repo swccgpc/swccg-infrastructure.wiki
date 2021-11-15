@@ -21,7 +21,12 @@
 * [Use CyberDuck to Connect S3](Use-CyberDuck-to-Connect-S3)
 
 
-## Terraform
+## Tools
+
+### Ansible
+* [Configuring EC2 Instances using Ansible](Configuring-EC2-Instances-using-Ansible)
+
+### Terraform
 * [Workstation Setup for working with Terraform](Workstation-Setup-for-working-with-Terraform)
 
 
