@@ -12,12 +12,12 @@
 * [Forum Signature Badges](Forum-Signature-Badges)
 * [Dealing with Bounced eMail Addresses by banning the domain](Dealing-with-Bounced-eMail-Addresses-by-banning-the-domain)
 
-## EC2
+## AWS _(Amazon Web Services)_
+
+### EC2
 * [Gaining SSH Access to EC2 Instances](Gaining-SSH-Access-to-EC2-Instances)
 
-
-## S3
-
+### S3
 * [Use CyberDuck to Connect S3](Use-CyberDuck-to-Connect-S3)
 
 
