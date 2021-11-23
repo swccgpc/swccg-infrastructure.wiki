@@ -3,7 +3,8 @@
 
 ## Change Management
 * [Infrastructure Changes](Infrastructure-Changes)
-
+* [Usage of Cognito as a Single Sign-On (SSO) System](Usages-of-Cognito-as-a-SSO-System)
+* [Migration of GEMP behind an Application Load Balancer](migrate-gemp-to-alb)
 
 ## [Domains](Domains)
 
@@ -13,6 +14,9 @@
 * [Dealing with Bounced eMail Addresses by banning the domain](Dealing-with-Bounced-eMail-Addresses-by-banning-the-domain)
 
 ## AWS _(Amazon Web Services)_
+
+### Cognito
+* [Usage of Cognito as a Single Sign-On (SSO) System](Usages-of-Cognito-as-a-SSO-System)
 
 ### EC2
 * [Gaining SSH Access to EC2 Instances](Gaining-SSH-Access-to-EC2-Instances)
