@@ -54,6 +54,7 @@
 | Software Development | ![Software Development.jpg](https://res.starwarsccg.org/badges/Software%20Development.jpg) |
 | SpecialProjects2 | ![SpecialProjects2.jpg](https://res.starwarsccg.org/badges/SpecialProjects2.jpg) |
 | TAdvocate | ![TAdvocate.jpg](https://res.starwarsccg.org/badges/TAdvocate.jpg) |
+| TechnologyAdvocate | ![TechnologyAdvocate.jpg](https://res.starwarsccg.org/badges/TechnologyAdvocate.jpg) |
 | TMW Champion | ![TMW Champion.jpg](https://res.starwarsccg.org/badges/TMW%20Champion.jpg) |
 | Tournament Chris | ![Tournament Chris.jpg](https://res.starwarsccg.org/badges/Tournament%20Chris.jpg) |
 | Tournament Committee | ![Tournament Committee.jpg](https://res.starwarsccg.org/badges/Tournament%20Committee.jpg) |
