@@ -80,7 +80,7 @@ Usage of Cognito as a Single Sign-On (SSO) System
 | forum | phpBB     | [aws-cognito extension](https://github.com/pmill/aws-cognito) |
 | www   | Wordpress | [Login with Cognito plugin](https://wordpress.org/plugins/login-with-cognito/) |
 | store | Wordpress | [Login with Cognito plugin](https://wordpress.org/plugins/login-with-cognito/) |
-| gemp  | GEMP      |                                                              |
+| gemp  | GEMP      | [Login use the Cognito REST API, accessed using the AWS-SDK for Java](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-cognito.html) |
 
 
 
