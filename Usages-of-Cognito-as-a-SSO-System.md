@@ -105,7 +105,7 @@ Usage of Cognito as a Single Sign-On (SSO) System
 
 
 
-## How services will intergrate with Cognito
+## How services will integrate with Cognito
 
 | Site  | Service   | Integration                                                  |
 | ----- | --------- | ------------------------------------------------------------ |
@@ -113,6 +113,16 @@ Usage of Cognito as a Single Sign-On (SSO) System
 | www   | Wordpress | [Login with Cognito plugin](https://wordpress.org/plugins/login-with-cognito/) |
 | store | Wordpress | [Login with Cognito plugin](https://wordpress.org/plugins/login-with-cognito/) |
 | gemp  | GEMP      | [Login use the Cognito REST API, accessed using the AWS-SDK for Java](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-cognito.html) |
+| | Javascript based services | Use AmplifyJS |
+
+
+### AmplifyJS
+
+* There is an Amplify framework _(code only)_ and there is the Amplify AWS console.
+* The Amplify AWS console is a high level abstraction of many underlying AWS services. _You do not need to use the Amplify AWS console as it abstracts a lot out and makes it difficult for advanced users to modify._
+* AWS highly recommends using the Amplify framework as it leverages the [Amazon Cognito Identity JS framework](https://github.com/aws-amplify/amplify-js/tree/main/packages/amazon-cognito-identity-js) _(`amazon-cognito-identity-js`)_ and makes it easier to setup authentication with Cognito for an app.
+* The Amplify and Amplify UI components are extremely useful and can be tied together without all the "do it for you" backend setup.
+
 
 
 
