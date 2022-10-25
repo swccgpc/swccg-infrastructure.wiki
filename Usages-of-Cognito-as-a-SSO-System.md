@@ -60,6 +60,38 @@ Usage of Cognito as a Single Sign-On (SSO) System
 * Allow sign in with `preferred_username` _(a username that your users can change)_
 
 
+### Cognito (JWT) Identity Token
+
+* Is a JWT Token.
+* Passed back from Cognito after successful login.
+
+* Contains OpenID attributes about the user identity:
+  * `name`
+  * `given_name`
+  * `family_name`
+  * `nickname`
+  * `email`
+
+
+
+### Cognito API References
+
+* https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-reference.html
+
+
+
+### Using the Access Token
+
+* The Access Token is a JWT Token.
+* The Access Token is returned after successful login and used for making subsequent API calls.
+
+* https://docs.amazonaws.cn/en_us/cognito/latest/developerguide/amazon-cognito-user-pools-using-the-access-token.html
+
+
+
+
+
+
 
 ## `auth.starwarsccg.org`
 
