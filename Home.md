@@ -6,6 +6,9 @@
 * [Usage of Cognito as a Single Sign-On (SSO) System](Usages-of-Cognito-as-a-SSO-System)
 * [Migration of GEMP behind an Application Load Balancer](migrate-gemp-to-alb)
 
+## [Databases](Databases)
+* [Upgrading RDS MariaDB](Upgrading-RDS-MariaDB)
+
 ## [Domains](Domains)
 
 
