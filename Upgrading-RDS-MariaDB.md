@@ -17,11 +17,14 @@ cd swccg-infrastructure/production/61-rds-parameter-group
 * The database engine major version can not be upgraded via the console. You must use the `aws` CLI:
 
 ### Find available target versions
+
 ```bash
-aws rds describe-db-engine-versions --engine='mariadb'| jq '.DBEngineVersions[] | "\(.DBParameterGroupFamily) \(.EngineVersion) \(.DBEngineVersionDescription)"'
+aws rds describe-db-engine-versions --engine='mariadb'| \
+  jq '.DBEngineVersions[] | "\(.DBParameterGroupFamily) \(.EngineVersion) \(.DBEngineVersionDescription)"'
 ```
 
 ### Upgrade the Database
+
 ```bash
 aws \
   rds modify-db-instance \
