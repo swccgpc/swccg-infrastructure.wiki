@@ -6,5 +6,6 @@
 | swccgpc.com     | [The SWCCG website until 2011](https://web.archive.org/web/20100504150531/http://www.swccgpc.com/).<br />Redirects to `www.StarWarsCCG.org` |
 | swccgMarket.com | [Formerly a marketplace for buying and selling SWCCG cards.](https://web.archive.org/web/20150220033733/http://www.swccgmarket.com/news/list)<br />Shut down back in 2016.<br />Redirects to `Store.StarWarsCCG.org` |
 | DeckTech.net    | [Formerly an online gaming community which included a SWCCG section.](https://web.archive.org/web/20140102145307/http://decktech.net/)<br />Shut down in 2014.<br />A static mirror is hosted on S3+CloudFront |
+| PlayersCommittee.org | Website about the SWCCG Players Committee. A static website hosted on GitHub. |
 
 
